@@ -1,0 +1,16 @@
+ccxt
+python-dotenv
+sqlalchemy
+psycopg2-binary
+pandas
+fastapi
+uvicorn
+gspread
+oauth2client
+yfinance
+websockets
+asyncpg
+greenlet
+numpy
+ta
+pydantic-settings
